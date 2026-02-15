@@ -1,0 +1,35 @@
+create database userdata;
+use userdata;
+create table data(Id int primary key auto_increment,email varchar(50),username varchar(100),password varchar(30));
+
+
+
+create database students;
+use students;
+create table studentdata(Student_name varchar(255),Roll_no int primary key,Class varchar(20),Email varchar(40),Phone_no int,Address varchar(255),Weight int,Height int,English int, Physics int,Chemistry int,Maths varchar(10),Psychology varchar(10),Biology varchar(10),Computer varchar(10),Student_Remarks varchar(255),Discipline varchar(10),Attendance int);
+alter table studentdata modify column Phone_no char(10);
+
+create table studentsdata(Student__name varchar(255) NOT NULL, Roll_no int Primary key, Class varchar(20),Email varchar(40), Phone_no int, Address varchar(255), Weight int, Height int, English int, Physics int, Chemistry int, Maths varchar(10), Psychology varchar(10), Biology varchar(10), Computer varchar(10), Student_Remarks varchar(255), Discipline varchar(10), Attendance int); 
+alter table studentsdata modify column Phone_no char(10)
+
+
+create database teacher;
+use teacher;
+
+create table teacherdata(Teacher_ID varchar(455) primary key, Password varchar(444));
+
+insert into teacherdata values("noothan12s1","scs111");
+
+insert into teacherdata values("prasanna12s2","scs121");
+
+insert into teacherdata values("rajesh12s3","scs131");
+
+insert into teacherdata values("girija12s4","scs141");
+
+insert into teacherdata values("indumati12s5","scs151");
+
+insert into teacherdata values("prarthana12s6","scs161");
+
+insert into teacherdata values("simi12s7","scs171");
+
+insert into teacherdata values("kausalya12s8","scs181");
