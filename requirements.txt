@@ -1,2 +1,4 @@
-flask
+tkinter
+Pillow
 mysql-connector-python
+matplotlib
